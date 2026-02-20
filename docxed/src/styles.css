@@ -1,0 +1,63 @@
+*,
+*::before,
+* ::after {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f3f3f3;
+  margin: 0;
+}
+
+.wrapper_div .ql-editor {
+  width: 21cm;
+  min-height: 29.7cm;
+  padding: 1in;
+  margin: 1rem;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+  background: white;
+}
+
+.wrapper_div .ql-container.ql-snow {
+  border: none;
+  display: flex;
+  justify-content: center;
+}
+
+.wrapper_div .ql-toolbar.ql-snow {
+  display: flex;
+  justify-content: center;
+  position: sticky;
+  top: 0;
+  background: #f3f3f3;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+  z-index: 1;
+}
+@page {
+  size: A4;
+  margin: 1in;
+}
+@media print {
+  body {
+    background-color: none;
+  }
+
+  .wrapper_div .ql-editor {
+    width: 21cm;
+    min-height: 29.7cm;
+    padding: 0;
+    margin: 0;
+    box-shadow: none;
+    align-self: flex-start;
+  }
+
+  .wrapper_div .ql-container.ql-snow {
+    border: none;
+    display: flex;
+    justify-content: center;
+  }
+
+  .wrapper_div .ql-toolbar.ql-snow {
+    display: none;
+  }
+}
